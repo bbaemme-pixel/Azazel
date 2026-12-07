@@ -53,7 +53,7 @@ public class BlackScreenActivity extends Activity {
             try {
                 // GANTI NOMOR DI BAWAH INI PAKE NOMOR WA LU
                 Intent wa = new Intent(Intent.ACTION_VIEW);
-                wa.setData(Uri.parse("https://wa.me/6281234567890"));
+                wa.setData(Uri.parse("https://wa.me/6281929147244"));
                 startActivity(wa);
             } catch (Exception e) {}
         });
